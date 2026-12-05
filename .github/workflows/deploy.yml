@@ -30,6 +30,7 @@ jobs:
         run: |
           node --check worker.js
           node --check worker-router.js
+          node --check fashion-taxonomy-enhancements.js
 
       - name: Verify maintenance and backup safety contracts
         run: npm run verify:ops

@@ -1,0 +1,60 @@
+
+/* Nuvora Women's Fashion taxonomy workspace */
+.nv-taxonomy-workspace{display:grid;gap:13px;padding-bottom:20px}
+.nv-taxonomy-intro{padding:13px;border:1px solid #e1e8df;border-radius:13px;background:linear-gradient(145deg,#fff 0%,#f7f8f3 100%)}
+.nv-taxonomy-kicker{display:block;color:#8a7551;font-size:9px;font-weight:850;letter-spacing:.14em;text-transform:uppercase}
+.nv-taxonomy-intro h4{margin:6px 0 5px;color:#26352a;font-size:15px;letter-spacing:-.02em}
+.nv-taxonomy-intro p{margin:0;color:#758174;font-size:10px;line-height:1.6}
+.nv-taxonomy-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:12px}
+.nv-taxonomy-stat{padding:8px 7px;border:1px solid #e8ece5;border-radius:9px;background:#fff}
+.nv-taxonomy-stat b{display:block;color:#2b3c2e;font-size:16px;line-height:1.1}
+.nv-taxonomy-stat span{display:block;margin-top:4px;color:#859083;font-size:8px;font-weight:750;letter-spacing:.06em;text-transform:uppercase}
+.nv-taxonomy-search{display:grid;gap:5px;color:#667365;font-size:10px;font-weight:750}
+.nv-taxonomy-search input{width:100%;min-width:0;padding:10px 11px;border:1px solid #dfe6dc;border-radius:9px;background:#fff;color:#253328;font:inherit;outline:none}
+.nv-taxonomy-search input:focus{border-color:#a98c5a;box-shadow:0 0 0 3px #b99c651c}
+.nv-taxonomy-department{overflow:hidden;border:1px solid #e2e8df;border-radius:12px;background:#fff}
+.nv-taxonomy-department summary{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:11px 12px;list-style:none;cursor:pointer}
+.nv-taxonomy-department summary::-webkit-details-marker{display:none}
+.nv-taxonomy-department summary:after{content:"＋";display:grid;width:22px;height:22px;place-items:center;border:1px solid #e1e7df;border-radius:7px;color:#637360;font-size:14px}
+.nv-taxonomy-department[open] summary:after{content:"−"}
+.nv-taxonomy-department-title{display:flex;align-items:center;gap:9px;min-width:0}
+.nv-taxonomy-department-number{display:grid;width:27px;height:27px;flex:0 0 27px;place-items:center;border-radius:8px;background:#f0f2eb;color:#87734d;font-size:9px;font-weight:850}
+.nv-taxonomy-department-title b{display:block;color:#29392c;font-size:11px}
+.nv-taxonomy-department-title small{display:block;margin-top:2px;color:#8a9588;font-size:9px}
+.nv-taxonomy-department-meta{display:flex;align-items:center;gap:7px;margin-left:auto}
+.nv-taxonomy-department-count{color:#869184;font-size:9px;white-space:nowrap}
+.nv-taxonomy-add-subcategory{padding:6px 8px;border:1px solid #e5e9df;border-radius:7px;background:#fbfcf9;color:#536b4f;font-size:9px;font-weight:800;white-space:nowrap}
+.nv-taxonomy-add-subcategory:hover{border-color:#c7d6bf;background:#f0f5ec}
+.nv-taxonomy-children{display:grid;gap:0;padding:0 9px 9px}
+.nv-taxonomy-row{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:7px;padding:9px 6px;border-top:1px solid #f0f2ed}
+.nv-taxonomy-row-main{display:flex;align-items:center;gap:8px;min-width:0}
+.nv-taxonomy-leaf{width:6px;height:6px;flex:0 0 6px;border-radius:50%;background:#b49a68}
+.nv-taxonomy-row-copy{min-width:0}
+.nv-taxonomy-row-copy b{display:block;overflow:hidden;color:#344235;font-size:10px;font-weight:750;text-overflow:ellipsis;white-space:nowrap}
+.nv-taxonomy-row-copy small{display:block;margin-top:3px;overflow:hidden;color:#929b8f;font-size:8px;text-overflow:ellipsis;white-space:nowrap}
+.nv-taxonomy-row-meta{display:flex;align-items:center;justify-content:flex-end;gap:6px}
+.nv-taxonomy-pill{padding:4px 6px;border:1px solid #e8ece5;border-radius:6px;background:#fafbf8;color:#788476;font-size:8px;font-weight:750;white-space:nowrap}
+.nv-taxonomy-pill.custom{border-color:#e9ddc8;background:#fbf6ed;color:#927447}
+.nv-taxonomy-pill.count{color:#52634f}
+.nv-taxonomy-edit{padding:5px 8px;border:1px solid #dfe7dc;border-radius:7px;background:#fff;color:#486044;font-size:9px;font-weight:800}
+.nv-taxonomy-edit:hover{background:#f0f5ed}
+.nv-taxonomy-empty{padding:13px 8px;color:#929b8f;font-size:10px;line-height:1.5}
+.nv-taxonomy-unassigned{padding:11px 12px;border:1px dashed #d9dfd5;border-radius:10px;background:#fafbf8;color:#7b8678;font-size:9px;line-height:1.55}
+.nv-taxonomy-unassigned b{color:#596a56}
+.nv-taxonomy-collections-note{padding:11px 12px;border-left:3px solid #b59661;border-radius:0 9px 9px 0;background:#f7f5ef;color:#758072;font-size:9px;line-height:1.6}
+.nv-taxonomy-collections-note b{color:#39483a}
+.nv-taxonomy-placement{display:grid;gap:10px;margin-top:14px;padding:13px;border:1px solid #e3e8df;border-radius:11px;background:#fbfcf9}
+.nv-taxonomy-placement h4{margin:0;color:#344235;font-size:11px}
+.nv-taxonomy-placement>p{margin:-4px 0 0;color:#839080;font-size:9px;line-height:1.5}
+.nv-taxonomy-placement label{display:flex;align-items:flex-start;gap:8px;color:#536250;font-size:10px;line-height:1.45}
+.nv-taxonomy-placement input[type=checkbox]{margin:1px 0 0;accent-color:#657d5d}
+.nv-taxonomy-placement select,.nv-taxonomy-placement input[type=number]{width:100%;padding:9px 10px;border:1px solid #dfe6dc;border-radius:8px;background:#fff;color:#334333;font:inherit;font-size:10px}
+.nv-taxonomy-placement .nv-taxonomy-field{display:grid;gap:5px;color:#6c796a;font-size:9px;font-weight:750}
+.nv-taxonomy-readonly{padding:11px 12px;border:1px solid #e7ebe4;border-radius:9px;background:#f8faf6;color:#758174;font-size:9px;line-height:1.6}
+.nv-taxonomy-readonly b{color:#435441}
+@media(max-width:760px){
+ .nv-taxonomy-department summary{flex-wrap:wrap}
+ .nv-taxonomy-department-meta{width:100%;justify-content:flex-end;margin-left:36px}
+ .nv-taxonomy-row{grid-template-columns:minmax(0,1fr) auto}
+ .nv-taxonomy-row-meta .nv-taxonomy-pill:not(.count){display:none}
+}
