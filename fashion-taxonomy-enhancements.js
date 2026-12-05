@@ -233,12 +233,12 @@
       const department = normalizeDepartment(category.department || inferDepartment(category));
       root.insertAdjacentHTML("beforeend",
         '<section class="nv-taxonomy-placement"><h4>Store placement</h4><p>Control where this subcategory belongs. It is not automatically promoted to the homepage.</p>' +
-        '<label class="nv-taxonomy-field">Department<select onchange="updateSkinCategory(' + jsonArg(category.slug) + ',\\'department\\',this.value)">' +
+        '<label class="nv-taxonomy-field">Department<select onchange="updateSkinCategory(' + jsonArg(category.slug) + ',\'department\',this.value)">' +
         departments.map(item => '<option value="' + safe(item.id) + '" ' + (item.id === department ? "selected" : "") + '>' + safe(item.label) + '</option>').join("") +
         '</select></label>' +
-        '<label><input type="checkbox" ' + (category.navigationVisible !== false ? "checked" : "") + ' onchange="updateSkinCategory(' + jsonArg(category.slug) + ',\\'navigationVisible\\',this.checked)"> Include in its department menu</label>' +
-        '<label><input type="checkbox" ' + (category.homeFeatured === true ? "checked" : "") + ' onchange="updateSkinCategory(' + jsonArg(category.slug) + ',\\'homeFeatured\\',this.checked)"> Eligible for a homepage feature</label>' +
-        '<label class="nv-taxonomy-field">Display order<input type="number" min="1" max="999" value="' + safe(category.sortOrder || 1) + '" onchange="updateSkinCategory(' + jsonArg(category.slug) + ',\\'sortOrder\\',this.value)"></label>' +
+        '<label><input type="checkbox" ' + (category.navigationVisible !== false ? "checked" : "") + ' onchange="updateSkinCategory(' + jsonArg(category.slug) + ',\'navigationVisible\',this.checked)"> Include in its department menu</label>' +
+        '<label><input type="checkbox" ' + (category.homeFeatured === true ? "checked" : "") + ' onchange="updateSkinCategory(' + jsonArg(category.slug) + ',\'homeFeatured\',this.checked)"> Eligible for a homepage feature</label>' +
+        '<label class="nv-taxonomy-field">Display order<input type="number" min="1" max="999" value="' + safe(category.sortOrder || 1) + '" onchange="updateSkinCategory(' + jsonArg(category.slug) + ',\'sortOrder\',this.value)"></label>' +
         '</section>');
     } else if (selection.type === "default-category") {
       const category = skinDefaultCategories().find(item => String(item.slug) === String(selection.id));
