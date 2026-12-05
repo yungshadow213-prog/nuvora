@@ -62,6 +62,11 @@
         sortOrder: Number.isFinite(storedOrder) && storedOrder > 0 ? Math.min(999, storedOrder) : index + 1
       };
     });
+    // Older versions promoted every custom category into a standalone header link.
+    // Keep those generated links out of the top-level navigation now that the
+    // taxonomy is department-based; department menus will own category discovery.
+    const generatedCategoryLinks = new Set(config.customCategories.map(category => "category-" + String(category.slug)));
+    config.navigationItems = (config.navigationItems || []).filter(link => !generatedCategoryLinks.has(String(link.id || "")));
     return config;
   };
 
@@ -211,11 +216,11 @@
   updateSkinCategory = function (slug, key, value) {
     const category = (skinBuilderConfig?.customCategories || []).find(item => String(item.slug) === String(slug));
     if (!category) return originalUpdateSkinCategory(slug, key, value);
+    skinHistoryCapture();
     if (key === "navigationVisible" || key === "homeFeatured") category[key] = !!value;
     else if (key === "sortOrder") category[key] = Math.max(1, Math.min(999, Number(value) || 1));
     else if (key === "department") category[key] = normalizeDepartment(value);
     else category[key] = String(value ?? "");
-    skinHistoryCapture();
     skinMarkDirty("Category placement changed in the draft.");
     renderSkinLibrary();
     queueSkinStudioPreview();
